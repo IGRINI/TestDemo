@@ -1,0 +1,35 @@
+# Unity cache and build artifacts
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+
+# Visual Studio / Rider / VS Code
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Unity packages
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Crash Reports
+sysinfo.txt
