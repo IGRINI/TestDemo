@@ -1,0 +1,61 @@
+#hud-root {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.hud-block {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 10px;
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 6px;
+}
+
+#hud-left {
+  left: 16px;
+  top: 16px;
+}
+
+#hud-right {
+  right: 16px;
+  top: 16px;
+}
+
+#health-value,
+#coins-value {
+  margin-left: 6px;
+}
+
+.gameover-root {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.gameover-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 24px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+  font-size: 28px;
+}
+
+#restart-button {
+  font-size: 18px;
+  margin-top: 10px;
+}

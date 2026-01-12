@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="Hud.uss" />
+  <ui:VisualElement name="hud-root">
+    <ui:VisualElement name="hud-left" class="hud-block">
+      <ui:Label name="health-title" text="HP" />
+      <ui:Label name="health-value" text="100" />
+    </ui:VisualElement>
+    <ui:VisualElement name="hud-right" class="hud-block">
+      <ui:Label name="coins-title" text="COINS" />
+      <ui:Label name="coins-value" text="0" />
+    </ui:VisualElement>
+    <ui:VisualElement name="gameover-root" class="gameover-root">
+      <ui:VisualElement class="gameover-panel">
+        <ui:Label name="gameover-title" text="GAME OVER" />
+        <ui:Button name="restart-button" text="RESTART" />
+      </ui:VisualElement>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

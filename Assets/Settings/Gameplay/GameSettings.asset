@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3338b0a47fa04135bbd0d61a4b4f5c70, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: 
+  config:
+    PlayerMaxHealth: 100
+    PlayerSpeed: 5
+    PlayerRadius: 0.5
+    FireInterval: 1
+    ProjectileSpeed: 10
+    ProjectileDamage: 25
+    ProjectileRadius: 0.15
+    ProjectileLifetime: 5
+    EnemyMaxHealth: 100
+    EnemySpeed: 3
+    EnemyRadius: 0.5
+    EnemyStopDistance: 0.8
+    EnemyDamagePerSecond: 5
+    EnemyAttackRange: 1
+    SpawnInterval: 7
+    SpawnMargin: 3
+    CoinRadius: 0.25
+    CoinPickupRadius: 0.7
+    CoinDropChance: 0.5
+    ObstacleCount: 25
+    ObstacleRadius: 0.75
+    ObstacleSpawnRadius: 25
